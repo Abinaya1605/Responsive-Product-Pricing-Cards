@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Perfect Plan</h1>
+        <p class="subtitle">
+            Simple pricing plans for everyone.
+        </p>
+
+        <div class="billing-toggle">
+            <button id="monthly" class="active"
+                aria-pressed="true">Monthly</button>
+
+            <button id="yearly"
+                aria-pressed="false">Yearly</button>
+        </div>
+
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <article class="card">
+                <h2>Starter</h2>
+                <p>Perfect for beginners</p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="199"
+                    data-yearly="1990">199</span>
+                </h3>
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>1 Project</li>
+                    <li>Basic Support</li>
+                    <li>5 GB Storage</li>
+                    <li>Basic Features</li>
+                    <li>Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </article>
+
+            <!-- Pro Plan -->
+            <article class="card popular">
+                <div class="ribbon">POPULAR</div>
+
+                <h2>Professional</h2>
+                <p>Perfect for professionals</p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="499"
+                    data-yearly="4990">499</span>
+                </h3>
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>10 Projects</li>
+                    <li>Priority Support</li>
+                    <li>50 GB Storage</li>
+                    <li>Advanced Features</li>
+                    <li>Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </article>
+
+            <!-- Team Plan -->
+            <article class="card">
+                <div class="ribbon best">BEST VALUE</div>
+
+                <h2>Team</h2>
+                <p>Perfect for teams</p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="999"
+                    data-yearly="9990">999</span>
+                </h3>
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>24/7 Support</li>
+                    <li>100 GB Storage</li>
+                    <li>All Premium Features</li>
+                    <li>Free Updates</li>
+                </ul>
+
+                <button class="choose-btn">Choose Plan</button>
+            </article>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
